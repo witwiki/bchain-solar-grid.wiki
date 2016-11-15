@@ -2,8 +2,16 @@
 
 ### Design of the Smart Contract
 Aspects of the Smart Contract that will feature in version 0.1
-- For each kWh produced by the grid owner, he/she will issue a sale (transaction in ether)
-- This will allocate her/him a reward based on the current kWh spot rate.
-- The rate will vary with the amount of total energy produced. For example, if more kWh are sold the rate would decrease. Basic market economics of supply and demand.
-- The contract will calculate the rate.
-- A consumer of energy can also purchase some kWh at the spot rate.
+
+**Grid Owner:**
+- For each kWh sold by the grid owner to be sold, he/she will issue a sale (transaction in ether)
+- This sale/transaction will allocate the grid owner with some **_ether_** based on the kWh spot rate calculated by the Smart Contract.
+- The rate will vary by the amount of total energy produced (supply) and the bid (demand). For example, if more kWh are sold the rate would decrease. [Basic market economics](http://www.investopedia.com/university/economics/economics3.asp) of supply and demand.
+
+**Smart Contract**
+- The contract will calculate this spot rate based on market demand (number of users on the platform) and supply (kWh produced by the grid owner).
+
+**Consumer**
+- A consumer will purchase some kWh at the spot rate.
+- The spot rate would vary based on market economics of supply and demand. 
+
