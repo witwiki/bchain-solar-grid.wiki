@@ -33,6 +33,7 @@ Aspects of the Smart Contract that will feature in version 0.1
 - A factor of time.
 
 **Supply and Demand Relationship**
+
 Let us use an example to explain the supply and demand relationship.
 
 > Imagine that a special edition CD of your favorite band is released for 0. Because the record company's previous analysis showed that consumers will not demand CDs at a price higher than 0, only ten CDs were released because the opportunity cost is too high for suppliers to produce more. If, however, the ten CDs are demanded by 20 people, the price will subsequently rise because, according to the demand relationship, as demand increases, so does the price. Consequently, the rise in price should prompt more CDs to be supplied as the supply relationship shows that the higher the price, the higher the quantity supplied.
