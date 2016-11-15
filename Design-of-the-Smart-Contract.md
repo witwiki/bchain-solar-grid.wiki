@@ -13,3 +13,7 @@ Aspects of the Smart Contract that will feature in version 0.1
 - A consumer will purchase some kWh at the spot rate.
 - The spot rate would vary based on market economics of supply and demand. 
 
+
+### How is price determined?
+
+Ref: http://www.rwe.com/web/cms/en/403722/rwe/press-news/how-the-electricity-price-is-determined/
