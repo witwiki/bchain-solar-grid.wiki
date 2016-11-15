@@ -25,12 +25,20 @@ Aspects of the Smart Contract that will feature in version 0.1
 - Law of Demand - if all factors remain equal, the higher the price of a product/service, the less people will demand it.
 - Not a factor of time.
 
+
+![Demand Curve](http://i.investopedia.com/inv/tutorials/site/economics/economics3.gif)
+
+
 **Supply**
 - Supply - how much of a product or service the market can offer.
 - Quantity Supplied - the amount of a product/service sellers are willing to supply for a certain price.
 - Supply Relationship - the correlation between price and quantity supplied.
 - Law of Supply - if all factors remain equal, the higher the price, the higher the quantity. In other words, higher price equate the seller to increase quantity to increase revenue.
 - A factor of time.
+
+
+![Supply Curve](http://i.investopedia.com/inv/tutorials/site/economics/economics4.gif)
+
 
 **Supply and Demand Relationship**
 
